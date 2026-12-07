@@ -1,3 +1,4 @@
+<!--
 <div align="center">
   <h1> Hey, I'm Maaz </h1>
   <p>
@@ -9,10 +10,34 @@
   <img src="https://github-readme-stats.vercel.app/api?username=maaz7409&show_icons=true&theme=dark&include_all_commits=true" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maaz7409&layout=compact&theme=dark" alt="Top Languages" />
   </p> 
-    -->
 </div>
+-->
+
+Machine Learning Researcher & OSS Contributor.
+
+Check out my work <a href=https://maaza-codes.vercel.app> here </a>
+
+### Tech Stack
+
+Languages
+
+![Languages](https://go-skill-icons.vercel.app/api/icons?i=python,cpp,rust,julia)
+
+ML / Scientific Computing
+
+![ML / Scientific Computing](https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,matplotlib,scipy,scikitlearn,pytorch,opencv,cuda)
+<img src="assets/numba.svg" height="48" alt="Numba" title="Numba" />
+
+Web & Deployment
+
+![Web & Deployment](https://go-skill-icons.vercel.app/api/icons?i=react,fastapi,docker,render)
+
+Other tools
+
+![Tools](https://go-skill-icons.vercel.app/api/icons?i=latex)
 
 
+### GitHub stats
 <table>
   <tr>
     <td>
@@ -24,25 +49,7 @@
   </tr>
 </table>
 
-
-## Tech Stack 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Julia](https://img.shields.io/badge/-Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) <!-- ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white) -->
-![Numba](https://img.shields.io/badge/Numba-00A3E0?style=for-the-badge&logo=Numba&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571.svg?style=for-the-badge&logo=fastapi)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green&v=1)
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+<!-- 
 
 ## Current/Ongoing Project(s)
 
@@ -172,13 +179,11 @@
 </p> -->
 
 
-
-
+<!--
 ## Contact Info
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maaz-khan-63100b313/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kmaaz7256@gmail.com)
-
-
+-->
 
 
 
