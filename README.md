@@ -32,6 +32,10 @@ Web & Deployment
 
 ![Web & Deployment](https://go-skill-icons.vercel.app/api/icons?i=react,fastapi,docker,render)
 
+Coding Agents
+
+![Coding Agents](https://go-skill-icons.vercel.app/api/icons?i=claudecode,codex,antigravity)
+
 Other tools
 
 ![Tools](https://go-skill-icons.vercel.app/api/icons?i=latex)
