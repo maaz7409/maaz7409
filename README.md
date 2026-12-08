@@ -36,6 +36,11 @@ Coding Agents
 
 ![Coding Agents](https://go-skill-icons.vercel.app/api/icons?i=claudecode,codex,antigravity)
 
+Formal Mathematics
+
+<img src="assets/lean.svg" height="48" alt="Lean" title="Lean" />
+<img src="assets/tauceti.svg" height="48" alt="Tau Ceti" title="Tau Ceti" />
+
 Other tools
 
 ![Tools](https://go-skill-icons.vercel.app/api/icons?i=latex)
