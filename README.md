@@ -38,8 +38,7 @@ Coding Agents
 
 Formal Mathematics
 
-<img src="assets/lean.svg" height="48" alt="Lean" title="Lean" />
-<img src="assets/tauceti.svg" height="48" alt="Tau Ceti" title="Tau Ceti" />
+<img src="assets/lean.svg" height="48" alt="Lean" title="Lean" /> <img src="assets/tauceti.svg" height="48" alt="Tau Ceti" title="Tau Ceti" />
 
 Other tools
 
