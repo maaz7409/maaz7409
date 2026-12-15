@@ -21,35 +21,19 @@ Check out my work <a href=https://maaza-codes.vercel.app> here </a>
 
 Languages
 
-<img src="assets/python.svg" height="48" alt="Python" title="Python" />
-<img src="assets/cpp.svg" height="48" alt="C++" title="C++" />
-<img src="assets/rust.svg" height="48" alt="Rust" title="Rust" />
-<img src="assets/julia.svg" height="48" alt="Julia" title="Julia" />
+<img src="assets/python.svg" height="48" alt="Python" title="Python" /> <img src="assets/cpp.svg" height="48" alt="C++" title="C++" /> <img src="assets/rust.svg" height="48" alt="Rust" title="Rust" /> <img src="assets/julia.svg" height="48" alt="Julia" title="Julia" />
 
 ML / Scientific Computing
 
-<img src="assets/numpy.svg" height="48" alt="NumPy" title="NumPy" />
-<img src="assets/pandas.svg" height="48" alt="Pandas" title="Pandas" />
-<img src="assets/matplotlib.svg" height="48" alt="Matplotlib" title="Matplotlib" />
-<img src="assets/scipy.svg" height="48" alt="SciPy" title="SciPy" />
-<img src="assets/scikitlearn.svg" height="48" alt="scikit-learn" title="scikit-learn" />
-<img src="assets/pytorch.svg" height="48" alt="PyTorch" title="PyTorch" />
-<img src="assets/opencv.svg" height="48" alt="OpenCV" title="OpenCV" />
-<img src="assets/cuda.svg" height="48" alt="CUDA" title="CUDA" />
-<img src="assets/numba.svg" height="48" alt="Numba" title="Numba" />
+<img src="assets/numpy.svg" height="48" alt="NumPy" title="NumPy" /> <img src="assets/pandas.svg" height="48" alt="Pandas" title="Pandas" /> <img src="assets/matplotlib.svg" height="48" alt="Matplotlib" title="Matplotlib" /> <img src="assets/scipy.svg" height="48" alt="SciPy" title="SciPy" /> <img src="assets/scikitlearn.svg" height="48" alt="scikit-learn" title="scikit-learn" /> <img src="assets/pytorch.svg" height="48" alt="PyTorch" title="PyTorch" /> <img src="assets/opencv.svg" height="48" alt="OpenCV" title="OpenCV" /> <img src="assets/cuda.svg" height="48" alt="CUDA" title="CUDA" /> <img src="assets/numba.svg" height="48" alt="Numba" title="Numba" />
 
 Web & Deployment
 
-<img src="assets/react.svg" height="48" alt="React" title="React" />
-<img src="assets/fastapi.svg" height="48" alt="FastAPI" title="FastAPI" />
-<img src="assets/docker.svg" height="48" alt="Docker" title="Docker" />
-<img src="assets/render.svg" height="48" alt="Render" title="Render" />
+<img src="assets/react.svg" height="48" alt="React" title="React" /> <img src="assets/fastapi.svg" height="48" alt="FastAPI" title="FastAPI" /> <img src="assets/docker.svg" height="48" alt="Docker" title="Docker" /> <img src="assets/render.svg" height="48" alt="Render" title="Render" />
 
 Coding Agents
 
-<img src="assets/claudecode.svg" height="48" alt="Claude Code" title="Claude Code" />
-<img src="assets/codex.svg" height="48" alt="Codex" title="Codex" />
-<img src="assets/antigravity.svg" height="48" alt="Antigravity" title="Antigravity" />
+<img src="assets/claudecode.svg" height="48" alt="Claude Code" title="Claude Code" /> <img src="assets/codex.svg" height="48" alt="Codex" title="Codex" /> <img src="assets/antigravity.svg" height="48" alt="Antigravity" title="Antigravity" />
 
 Formal Mathematics
 
